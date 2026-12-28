@@ -1,7 +1,7 @@
 // Site content — edited with the editor at /edit. Plain JSON after the "=".
 window.PORTFOLIO = {
   "version": 2,
-  "updated": "2026-11-17T09:03:05.264Z",
+  "updated": "2026-12-28T12:00:00.000Z",
   "profile": {
     "name": "batuarchv",
     "role": "Cover artist & visual designer",
@@ -550,6 +550,179 @@ window.PORTFOLIO = {
           ]
         },
         {
+          "id": "grrcan",
+          "kind": "gallery",
+          "name": "Grrcan Channel",
+          "tag": "Grrcan",
+          "section": "3D character films",
+          "title": "Grrcan",
+          "subtitle": "Grabbity · 2026",
+          "text": "Short 3D films in which Grrcan tells the stories behind songs: Burial’s Archangel and the Petr Čech line in Eşkiya.",
+          "items": [
+            {
+              "image": "grrcan-archangel",
+              "title": "Archangel",
+              "caption": "film · 1:51",
+              "video": "grrcan-archangel.mp4"
+            },
+            {
+              "image": "grrcan-cech",
+              "title": "Petr Čech",
+              "caption": "film · 0:54",
+              "video": "grrcan-petr-cech.mp4"
+            },
+            {
+              "image": "grrcan-still-1",
+              "title": "Archangel",
+              "caption": "still"
+            },
+            {
+              "image": "grrcan-still-2",
+              "title": "Archangel",
+              "caption": "still"
+            },
+            {
+              "image": "grrcan-still-3",
+              "title": "Petr Čech",
+              "caption": "still"
+            },
+            {
+              "image": "grrcan-still-4",
+              "title": "Petr Čech",
+              "caption": "still"
+            }
+          ],
+          "tile": {
+            "style": "slideshow",
+            "images": [
+              "grrcan-still-1",
+              "grrcan-cech",
+              "grrcan-still-4"
+            ],
+            "focus": "center 40%"
+          },
+          "banner": {
+            "style": "cards",
+            "images": [
+              "grrcan-still-1",
+              "grrcan-cech",
+              "grrcan-still-4"
+            ],
+            "background": "grrcan-archangel"
+          }
+        },
+        {
+          "id": "cosk8",
+          "kind": "gallery",
+          "name": "Co sk8",
+          "tag": "Co sk8",
+          "section": "Browser game",
+          "title": "Co sk8",
+          "subtitle": "Crash Out Entertainment · 2026",
+          "text": "A 3D skate game that runs in the browser, set in the world of Crash Out: its mascot, its artists and a night-time Istanbul skyline.",
+          "button": {
+            "label": "Play",
+            "url": "https://crashoutent.com/cosk8"
+          },
+          "items": [
+            {
+              "image": "cosk8-1",
+              "title": "Back wall",
+              "caption": "winter park"
+            },
+            {
+              "image": "cosk8-2",
+              "title": "Park",
+              "caption": "winter park"
+            },
+            {
+              "image": "cosk8-3",
+              "title": "Tabak//Trafik shop",
+              "caption": "winter park"
+            },
+            {
+              "image": "cosk8-4",
+              "title": "Christmas tree",
+              "caption": "winter park"
+            },
+            {
+              "image": "cosk8-5",
+              "title": "First ramp",
+              "caption": "winter park"
+            }
+          ],
+          "tile": {
+            "style": "slideshow",
+            "images": [
+              "cosk8-1",
+              "cosk8-3",
+              "cosk8-4"
+            ]
+          },
+          "banner": {
+            "style": "cards",
+            "images": [
+              "cosk8-1",
+              "cosk8-3",
+              "cosk8-4"
+            ],
+            "background": "cosk8-2"
+          }
+        },
+        {
+          "id": "crashoutent",
+          "kind": "gallery",
+          "name": "crashoutent.com",
+          "tag": "crashoutent.com",
+          "section": "Website",
+          "title": "crashoutent.com",
+          "subtitle": "Crash Out Entertainment · 2026",
+          "text": "One-page site for Crash Out Entertainment, with a 3D mascot, releases, events, artists and a game. Shown here in its Christmas look.",
+          "button": {
+            "label": "Visit site",
+            "url": "https://crashoutent.com"
+          },
+          "items": [
+            {
+              "image": "crashoutent-1",
+              "title": "Home"
+            },
+            {
+              "image": "crashoutent-3",
+              "title": "Releases"
+            },
+            {
+              "image": "crashoutent-2",
+              "title": "Crash//Out Nights"
+            },
+            {
+              "image": "crashoutent-4",
+              "title": "Artists"
+            },
+            {
+              "image": "crashoutent-5",
+              "title": "Contact"
+            }
+          ],
+          "tile": {
+            "style": "slideshow",
+            "images": [
+              "crashoutent-1",
+              "crashoutent-3",
+              "crashoutent-2"
+            ]
+          },
+          "banner": {
+            "style": "cards",
+            "images": [
+              "crashoutent-1",
+              "crashoutent-3",
+              "crashoutent-2"
+            ],
+            "background": "crashoutent-1"
+          }
+        },
+        {
           "id": "yalniz",
           "kind": "gallery",
           "name": "UYUMA — Music Video",
@@ -630,22 +803,63 @@ window.PORTFOLIO = {
             "style": "app",
             "images": [
               "prism-icon",
-              "prism-sidebar"
+              "prism-film"
             ]
           },
           "banner": {
             "style": "cards",
             "images": [
-              "prism-sidebar",
-              "prism-spectrum",
-              "prism-lens"
+              "prism-new-site",
+              "prism-new-beam",
+              "prism-new-color"
             ],
-            "background": "prism-dark"
+            "background": "prism-film"
           },
           "items": [
             {
               "image": "prism-icon",
               "title": "App icon"
+            },
+            {
+              "image": "prism-film",
+              "title": "Prism film",
+              "caption": "0:22",
+              "video": "prism-film.mp4"
+            },
+            {
+              "image": "prism-new-site",
+              "title": "Prism website",
+              "caption": "new look"
+            },
+            {
+              "image": "prism-new-start",
+              "title": "Start page",
+              "caption": "new look"
+            },
+            {
+              "image": "prism-new-beam",
+              "title": "Beam",
+              "caption": "new look"
+            },
+            {
+              "image": "prism-new-color",
+              "title": "Pick Color",
+              "caption": "design tools"
+            },
+            {
+              "image": "prism-new-fonts",
+              "title": "Inspect Fonts",
+              "caption": "design tools"
+            },
+            {
+              "image": "prism-new-images",
+              "title": "Save Image",
+              "caption": "design tools"
+            },
+            {
+              "image": "prism-new-spectrum",
+              "title": "Spectrum",
+              "caption": "new look"
             },
             {
               "image": "prism-sidebar",
