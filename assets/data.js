@@ -460,6 +460,130 @@ window.PORTFOLIO = {
           ]
         },
         {
+          "id": "posters",
+          "kind": "gallery",
+          "name": "Posters Channel",
+          "tag": "Posters",
+          "section": "Event posters",
+          "title": "Posters",
+          "subtitle": "Concerts & club nights · 2026",
+          "text": "Posters for concerts and club nights.",
+          "items": [
+            {
+              "image": "poster-vonn-1",
+              "title": "VONN",
+              "caption": "IF Beşiktaş · 13 Jan 2027"
+            },
+            {
+              "image": "poster-vonn-2",
+              "title": "VONN",
+              "caption": "IF Beşiktaş · 13 Jan 2027"
+            },
+            {
+              "image": "poster-vonn-3",
+              "title": "VONN",
+              "caption": "IF Beşiktaş · 13 Jan 2027"
+            },
+            {
+              "image": "poster-vonn-4",
+              "title": "VONN",
+              "caption": "IF Beşiktaş · 13 Jan 2027"
+            }
+          ],
+          "tile": {
+            "style": "slideshow",
+            "images": [
+              "poster-vonn-1",
+              "poster-vonn-2",
+              "poster-vonn-4"
+            ],
+            "focus": "center 22%"
+          },
+          "banner": {
+            "style": "cards",
+            "images": [
+              "poster-vonn-1",
+              "poster-vonn-2",
+              "poster-vonn-3"
+            ],
+            "background": "poster-vonn-2"
+          }
+        },
+        {
+          "id": "grabbity",
+          "kind": "gallery",
+          "name": "Grabbity Channel",
+          "tag": "Grabbity",
+          "section": "3D characters & films",
+          "title": "Grabbity",
+          "subtitle": "Grrcan & GRRSU · 2026",
+          "text": "A 3D story channel about music and sport, told by two furry cats, Grrcan and GRRSU. I work on the characters, the sets, light and animation in Blender, and the final edit with voice, music and subtitles. So far: the story behind Burial’s Archangel, the Petr Čech line in Eşkiya, and GRRSU on a train ride with a bag of new records.",
+          "items": [
+            {
+              "image": "grrcan-archangel",
+              "title": "Grrcan: Archangel",
+              "caption": "film · 1:51",
+              "video": "grrcan-archangel.mp4"
+            },
+            {
+              "image": "grrcan-cech",
+              "title": "Grrcan: Petr Čech",
+              "caption": "film · 0:54",
+              "video": "grrcan-petr-cech.mp4"
+            },
+            {
+              "image": "grrsu-1",
+              "title": "GRRSU: Train",
+              "caption": "film · 0:17",
+              "video": "grrsu-train.mp4"
+            },
+            {
+              "image": "grrcan-still-1",
+              "title": "Grrcan: Archangel",
+              "caption": "still"
+            },
+            {
+              "image": "grrcan-still-2",
+              "title": "Grrcan: Archangel",
+              "caption": "still"
+            },
+            {
+              "image": "grrcan-still-3",
+              "title": "Grrcan: Petr Čech",
+              "caption": "still"
+            },
+            {
+              "image": "grrcan-still-4",
+              "title": "Grrcan: Petr Čech",
+              "caption": "still"
+            },
+            {
+              "image": "grrsu-2",
+              "title": "GRRSU: Train",
+              "caption": "still"
+            }
+          ],
+          "tile": {
+            "style": "slideshow",
+            "images": [
+              "grrcan-still-1",
+              "grrsu-1",
+              "grrcan-cech",
+              "grrsu-2"
+            ],
+            "focus": "center 40%"
+          },
+          "banner": {
+            "style": "cards",
+            "images": [
+              "grrcan-still-1",
+              "grrsu-1",
+              "grrcan-cech"
+            ],
+            "background": "grrcan-archangel"
+          }
+        },
+        {
           "id": "tape",
           "kind": "gallery",
           "name": "Tape Canavarı 3000",
@@ -550,68 +674,6 @@ window.PORTFOLIO = {
           ]
         },
         {
-          "id": "grrcan",
-          "kind": "gallery",
-          "name": "Grrcan Channel",
-          "tag": "Grrcan",
-          "section": "3D character films",
-          "title": "Grrcan",
-          "subtitle": "Grabbity · 2026",
-          "text": "Short 3D films in which Grrcan tells the stories behind songs: Burial’s Archangel and the Petr Čech line in Eşkiya.",
-          "items": [
-            {
-              "image": "grrcan-archangel",
-              "title": "Archangel",
-              "caption": "film · 1:51",
-              "video": "grrcan-archangel.mp4"
-            },
-            {
-              "image": "grrcan-cech",
-              "title": "Petr Čech",
-              "caption": "film · 0:54",
-              "video": "grrcan-petr-cech.mp4"
-            },
-            {
-              "image": "grrcan-still-1",
-              "title": "Archangel",
-              "caption": "still"
-            },
-            {
-              "image": "grrcan-still-2",
-              "title": "Archangel",
-              "caption": "still"
-            },
-            {
-              "image": "grrcan-still-3",
-              "title": "Petr Čech",
-              "caption": "still"
-            },
-            {
-              "image": "grrcan-still-4",
-              "title": "Petr Čech",
-              "caption": "still"
-            }
-          ],
-          "tile": {
-            "style": "slideshow",
-            "images": [
-              "grrcan-still-1",
-              "grrcan-cech",
-              "grrcan-still-4"
-            ],
-            "focus": "center 40%"
-          },
-          "banner": {
-            "style": "cards",
-            "images": [
-              "grrcan-still-1",
-              "grrcan-cech",
-              "grrcan-still-4"
-            ],
-            "background": "grrcan-archangel"
-          }
-        },
-        {
           "id": "cosk8",
           "kind": "gallery",
           "name": "Co sk8",
@@ -677,7 +739,7 @@ window.PORTFOLIO = {
           "section": "Website",
           "title": "crashoutent.com",
           "subtitle": "Crash Out Entertainment · 2026",
-          "text": "One-page site for Crash Out Entertainment, with a 3D mascot, releases, events, artists and a game. Shown here in its Christmas look.",
+          "text": "One-page site for Crash Out Entertainment, with a 3D mascot, releases, events, artists and a game. Creative direction by Selin Sarp (@selinsa8), design and build by me. Shown here in its Christmas look.",
           "button": {
             "label": "Visit site",
             "url": "https://crashoutent.com"
@@ -721,70 +783,6 @@ window.PORTFOLIO = {
             ],
             "background": "crashoutent-1"
           }
-        },
-        {
-          "id": "yalniz",
-          "kind": "gallery",
-          "name": "UYUMA — Music Video",
-          "tag": "UYUMA — video",
-          "title": "UYUMA",
-          "subtitle": "sulga · music video · 2025",
-          "text": "Music video from the 80B album.",
-          "youtube": "Y0g8vlKtbV4",
-          "button": {
-            "label": "Open on YouTube",
-            "url": "https://www.youtube.com/watch?v=BQtHUmRcaS8"
-          },
-          "tile": {
-            "style": "youtube"
-          },
-          "banner": {
-            "style": "youtube"
-          },
-          "items": [],
-          "section": "UYUMA - Music Video"
-        },
-        {
-          "id": "cursors",
-          "kind": "gallery",
-          "name": "Wii Cursors",
-          "tag": "Wii Cursors",
-          "title": "Custom Wii Cursors",
-          "subtitle": "20+ HiDPI cursors for macOS & Windows",
-          "text": "The pointer you're holding right now. 20+ HiDPI Wii-style cursors for macOS & Windows — free on Gumroad.",
-          "button": {
-            "label": "Get them",
-            "url": "https://batuarchv.gumroad.com/l/customwiicursors"
-          },
-          "tile": {
-            "style": "cursors",
-            "images": [
-              "wii-1"
-            ]
-          },
-          "banner": {
-            "style": "cards",
-            "images": [
-              "wii-1",
-              "wii-2",
-              "wii-3"
-            ],
-            "background": "wii-2"
-          },
-          "items": [
-            {
-              "image": "wii-1",
-              "title": "Custom Wii Cursors"
-            },
-            {
-              "image": "wii-2",
-              "title": "Custom Wii Cursors"
-            },
-            {
-              "image": "wii-3",
-              "title": "Custom Wii Cursors"
-            }
-          ]
         },
         {
           "id": "prism",
@@ -904,6 +902,122 @@ window.PORTFOLIO = {
               "image": "prism-imports",
               "title": "Imports",
               "caption": "Chrome, Arc, Safari…"
+            }
+          ]
+        },
+        {
+          "id": "lidopen",
+          "kind": "gallery",
+          "name": "LidOpen",
+          "tag": "LidOpen",
+          "section": "App — design & build",
+          "title": "LidOpen",
+          "subtitle": "Menu bar app for macOS · 2026",
+          "text": "Turns the MacBook screen off while the lid stays open, and controls every display from the menu bar: brightness, contrast, volume, input, hidden resolutions and colour modes. It also has Picture in Picture, virtual screens and keyboard shortcuts.",
+          "items": [
+            {
+              "image": "lidopen-icon",
+              "title": "App icon"
+            }
+          ],
+          "tile": {
+            "style": "app",
+            "images": [
+              "lidopen-icon"
+            ]
+          },
+          "banner": {
+            "style": "cards",
+            "images": [
+              "lidopen-icon"
+            ]
+          }
+        },
+        {
+          "id": "yalniz",
+          "kind": "gallery",
+          "name": "UYUMA — Music Video",
+          "tag": "UYUMA — video",
+          "title": "UYUMA",
+          "subtitle": "sulga · music video · 2025",
+          "text": "Music video from the 80B album.",
+          "youtube": "Y0g8vlKtbV4",
+          "button": {
+            "label": "Open on YouTube",
+            "url": "https://www.youtube.com/watch?v=BQtHUmRcaS8"
+          },
+          "tile": {
+            "style": "youtube"
+          },
+          "banner": {
+            "style": "youtube"
+          },
+          "items": [],
+          "section": "UYUMA - Music Video"
+        },
+        {
+          "id": "contact",
+          "kind": "contact",
+          "name": "Message Board",
+          "tag": "Message Board",
+          "title": "Message Board",
+          "subtitle": "Got a release coming up?",
+          "text": "Covers, release identities, merch, canvases and motion. Write to the work address for projects.",
+          "button": {
+            "label": "Write an e-mail",
+            "url": "mailto:batu@crashoutent.com"
+          },
+          "tile": {
+            "style": "mail"
+          },
+          "banner": {
+            "style": "mail"
+          },
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "channels": [
+        {
+          "id": "cursors",
+          "kind": "gallery",
+          "name": "Wii Cursors",
+          "tag": "Wii Cursors",
+          "title": "Custom Wii Cursors",
+          "subtitle": "20+ HiDPI cursors for macOS & Windows",
+          "text": "The pointer you're holding right now. 20+ HiDPI Wii-style cursors for macOS & Windows — free on Gumroad.",
+          "button": {
+            "label": "Get them",
+            "url": "https://batuarchv.gumroad.com/l/customwiicursors"
+          },
+          "tile": {
+            "style": "cursors",
+            "images": [
+              "wii-1"
+            ]
+          },
+          "banner": {
+            "style": "cards",
+            "images": [
+              "wii-1",
+              "wii-2",
+              "wii-3"
+            ],
+            "background": "wii-2"
+          },
+          "items": [
+            {
+              "image": "wii-1",
+              "title": "Custom Wii Cursors"
+            },
+            {
+              "image": "wii-2",
+              "title": "Custom Wii Cursors"
+            },
+            {
+              "image": "wii-3",
+              "title": "Custom Wii Cursors"
             }
           ]
         },
@@ -1039,31 +1153,8 @@ window.PORTFOLIO = {
               "caption": "2026"
             }
           ]
-        },
-        {
-          "id": "contact",
-          "kind": "contact",
-          "name": "Message Board",
-          "tag": "Message Board",
-          "title": "Message Board",
-          "subtitle": "Got a release coming up?",
-          "text": "Covers, release identities, merch, canvases and motion. Write to the work address for projects.",
-          "button": {
-            "label": "Write an e-mail",
-            "url": "mailto:batu@crashoutent.com"
-          },
-          "tile": {
-            "style": "mail"
-          },
-          "banner": {
-            "style": "mail"
-          },
-          "hidden": true
         }
       ]
-    },
-    {
-      "channels": []
     }
   ]
 };
