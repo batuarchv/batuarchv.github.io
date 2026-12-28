@@ -488,14 +488,19 @@ window.PORTFOLIO = {
               "image": "poster-vonn-4",
               "title": "VONN",
               "caption": "IF Beşiktaş · 13 Jan 2027"
+            },
+            {
+              "image": "poster-nights-3",
+              "title": "Crash//Out Nights #3",
+              "caption": "Thirtythree · 7 Jan 2027"
             }
           ],
           "tile": {
             "style": "slideshow",
             "images": [
               "poster-vonn-1",
-              "poster-vonn-2",
-              "poster-vonn-4"
+              "poster-nights-3",
+              "poster-vonn-2"
             ],
             "focus": "center 22%"
           },
@@ -503,8 +508,8 @@ window.PORTFOLIO = {
             "style": "cards",
             "images": [
               "poster-vonn-1",
-              "poster-vonn-2",
-              "poster-vonn-3"
+              "poster-nights-3",
+              "poster-vonn-2"
             ],
             "background": "poster-vonn-2"
           }
